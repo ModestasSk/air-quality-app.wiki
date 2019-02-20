@@ -1,4 +1,4 @@
-Welcome to the air-quality-app wiki!
+
 [API Documentation](https://api-docs.airvisual.com/)
 # API definition
 ##  4 Methods used:
