@@ -2,11 +2,9 @@
 [API Documentation](https://api-docs.airvisual.com/)
 # API definition
 ##  4 Methods used:
-* List supported states in a country
 * Get specified city data
 * List supported stations in a city
 * Get specified station data
-* Get nearest city data (IP geolocation)
 * Nearest city [api.airvisual.com/v2/nearest_city?key={{YOUR_API_KEY}}](api.airvisual.com/v2/nearest_city?key={{YOUR_API_KEY}})
 * All cities in a country [api.airvisual.com/v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}](api.airvisual.com/v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}})
 
