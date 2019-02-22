@@ -20,7 +20,7 @@
 * Get specified station data
 * Nearest city [api.airvisual.com/v2/nearest_city?key={{YOUR_API_KEY}}](api.airvisual.com/v2/nearest_city?key={{YOUR_API_KEY}})
 * All cities in a country [api.airvisual.com/v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}](api.airvisual.com/v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}})
-* HTTP Methods: GET Nearest City, GET all cities in a country, GET specified city data, GET Nearest station data, GET Specified stations data. 
+* HTTP Methods: GET Nearest City, GET all cities in a country, GET specified city data, GET Nearest station data, GET Specified stations data, GET Nearest station. 
 ### URI
 * /states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
 * /nearest_city?key={{YOUR_API_KEY}}
