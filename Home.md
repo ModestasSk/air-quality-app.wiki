@@ -1,5 +1,11 @@
 
 [API Documentation](https://api-docs.airvisual.com/)
+## Entity
+* WeatherQuality
+* ID - country name (string)
+* Creation Date - Gets the date from when were the statistics recorder by the weather station.
+* Attributes: ID, City, Date, WQAttributes (Air Quality Index, temperature, humidity, wind speed, wind direction, weather icon)
+
 # API definition
 ##  5 Methods used:
 * Get specified city data
