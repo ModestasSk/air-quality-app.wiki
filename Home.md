@@ -10,7 +10,7 @@
 
 # UI definition
 ## UI structure definition 
-* Main window will have an simple UI in which you can only see your current locations air quality index, city name and date when it was last updated. You can expand the view and view the rest of the cities.
+* Main window will have an simple UI in which you can only see your current locations air quality index, city name, additional stats and a date when it was last updated. You can expand the view and view the rest of the cities.
 ## Views
 * -https://wireframe.cc/r7Twmy 
 * -https://wireframe.cc/xCJv24 
