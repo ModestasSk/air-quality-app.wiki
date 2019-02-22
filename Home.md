@@ -1,7 +1,7 @@
 
 [API Documentation](https://api-docs.airvisual.com/)
 # API definition
-##  4 Methods used:
+##  5 Methods used:
 * Get specified city data
 * List supported stations in a city
 * Get specified station data
