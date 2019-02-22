@@ -6,7 +6,7 @@
 * Creation Date - Gets the date from when were the statistics recorder by the weather station.
 * Attributes: City (String), TimeStamp (String), WQAttributes (Air Quality Index, temperature, humidity, wind speed, wind direction, weather icon)
 ## Restrictions
-* City: Length 2
+* City: Length 100
 * Timestamp in correct format
 * Humidity: 0-100
 * Temperature: -50 - 50
