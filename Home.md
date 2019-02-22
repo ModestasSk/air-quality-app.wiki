@@ -20,10 +20,12 @@
 * Get specified station data
 * Nearest city [api.airvisual.com/v2/nearest_city?key={{YOUR_API_KEY}}](api.airvisual.com/v2/nearest_city?key={{YOUR_API_KEY}})
 * All cities in a country [api.airvisual.com/v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}](api.airvisual.com/v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}})
-
+* HTTP Methods: GET Nearest City, GET all cities in a country, GET specific city data
+* 400 Error when the country or its city is not found
+* 500 -
 # UI definition
 ## UI structure definition 
-* Main window will have an simple UI in which you can only see your current locations air quality index, city name, additional stats and a date when it was last updated. You can expand the view and view the rest of the cities.
+* Main window will have an simple UI in which you can only see your current locations air quality index, city name, additional stats and a date when it was last updated. You can expand the view and view the rest of the cities that are in the same country.
 ## Views
 * -https://wireframe.cc/r7Twmy 
 * -https://wireframe.cc/xCJv24 
