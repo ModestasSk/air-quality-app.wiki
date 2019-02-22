@@ -3,7 +3,7 @@
 ## Entity
 * WeatherQuality
 * ID - country name (string)
-* Creation Date - Gets the date from when were the statistics recorder by the weather station.
+* Creation Date - timestamp
 * Attributes: City (String), TimeStamp (String), WQAttributes (Air Quality Index, temperature, humidity, wind speed, wind direction, weather icon)
 ## Restrictions
 * City: Length 100
