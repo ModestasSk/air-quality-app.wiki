@@ -15,11 +15,11 @@
 
 # API definition
 ##  5 HTTP Methods used:
-* GET Nearest City api.airvisual.com/v2/nearest_city?key={{YOUR_API_KEY}}](api.airvisual.com/v2/nearest_city?key={{YOUR_API_KEY}})
-* GET specified city data api.airvisual.com/v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
-* GET all cities in a country api.airvisual.com/v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
-* GET supported stations in a city api.airvisual.com/v2/stations?city={{CITY_NAME}}&state={{STATE_NAME}}&country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
-* GET specified station data api.airvisual.com/v2/station?station={{STATION_NAME}}&city={{CITY_NAME}}&state={{STATE_NAME}}&country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
+* GET Nearest City - api.airvisual.com/v2/nearest_city?key={{YOUR_API_KEY}}
+* GET specified city data - api.airvisual.com/v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
+* GET all cities in a country - api- irvisual.com/v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
+* GET supported stations in a city - api.airvisual.com/v2/stations?city={{CITY_NAME}}&state={{STATE_NAME}}&country={{COUNTRY_NAME}}&key={{YOUR_API- EY}}
+* GET specified station data - api.airvisual.com/v2/station?station={{STATION_NAME}}&city={{CITY_NAME}}&state={{STATE_NAME}}&country={{COUNT- _NAME}}&key={{YOUR_API_KEY}}
 
 ### URI
 * /states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
