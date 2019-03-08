@@ -15,19 +15,11 @@
 
 # API definition
 ##  5 HTTP Methods used:
-* GET Nearest City - api.airvisual.com/v2/nearest_city?key={{YOUR_API_KEY}}
-* GET specified city data - api.airvisual.com/v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
-* GET all cities in a country - api- irvisual.com/v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
-* GET supported stations in a city - api.airvisual.com/v2/stations?city={{CITY_NAME}}&state={{STATE_NAME}}&country={{COUNTRY_NAME}}&key={{YOUR_API- EY}}
-* GET specified station data - api.airvisual.com/v2/station?station={{STATION_NAME}}&city={{CITY_NAME}}&state={{STATE_NAME}}&country={{COUNT- _NAME}}&key={{YOUR_API_KEY}}
-
-### URI
-* /states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
-* /nearest_city?key={{YOUR_API_KEY}}
-* /nearest_city?lat={{LATITUDE}}&lon={{LONGITUDE}}&key={{YOUR_API_KEY}}
-* /stations?city={{CITY_NAME}}&state={{STATE_NAME}}&country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
-* /station?station={{STATION_NAME}}&city={{CITY_NAME}}&state={{STATE_NAME}}&country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
-* /v2/nearest_station?lat={{LATITUDE}}&lon={{LONGITUDE}}&key={{YOUR_API_KEY}}
+* GET Nearest City - /v2/nearest_city?key={{YOUR_API_KEY}}
+* GET specified city data - /v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
+* GET all cities in a country - /v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
+* GET supported stations in a city - /v2/stations?city={{CITY_NAME}}&state={{STATE_NAME}}&country={{COUNTRY_NAME}}&key={{YOUR_API- EY}}
+* GET specified station data - /v2/station?station={{STATION_NAME}}&city={{CITY_NAME}}&state={{STATE_NAME}}&country={{COUNT- _NAME}}&key={{YOUR_API_KEY}}
 * 400 - Error when the country or its city is not found
 * 500 - Internal server error
 # UI definition
