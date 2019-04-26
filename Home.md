@@ -28,3 +28,7 @@
 ## Views
 * -https://wireframe.cc/r7Twmy 
 * -https://wireframe.cc/xCJv24 
+
+## Screenshots
+*![Frontpage, with nearest city data, like aqius, humidity, wind speed etc...](https://gyazo.com/30b5c24bfe8be2c04781111c3f7a9a73)
+*[Bottom of frontpage, List of countries](https://gyazo.com/618a80af74982875e60f63714b5bf063)
