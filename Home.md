@@ -20,6 +20,7 @@
 * GET all cities in a country - /v2/states?country={{COUNTRY_NAME}}&key={{YOUR_API_KEY}}
 * GET supported stations in a city - /v2/stations?city={{CITY_NAME}}&state={{STATE_NAME}}&country={{COUNTRY_NAME}}&key={{YOUR_API- EY}}
 * GET specified station data - /v2/station?station={{STATION_NAME}}&city={{CITY_NAME}}&state={{STATE_NAME}}&country={{COUNT- _NAME}}&key={{YOUR_API_KEY}}
+Issimti nenorimas salis is saraso.
 * 400 - Error when the country or its city is not found
 * 500 - Internal server error
 # UI definition
