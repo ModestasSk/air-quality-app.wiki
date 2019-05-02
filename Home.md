@@ -35,3 +35,4 @@ Issimti nenorimas salis is saraso.
 * [Bottom of frontpage, List of countries](https://gyazo.com/618a80af74982875e60f63714b5bf063)
 * [Different countries support ](https://gyazo.com/1f15a109ef135c46c995885132ab809c)
 * [CSS magic](https://gyazo.com/96dbc689df9d7e87fb3271d10b45f6b0)
+* [Youtube](https://www.youtube.com/watch?v=lX_7f45q12g)
